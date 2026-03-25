@@ -6,6 +6,16 @@
 # Python
 __pycache__/
 *.pyc
+.venv/
+
+# Environment / secrets
+.env
+
+# State and cache files
+data/cache/
+data/output/
+data/portfolio_state.json
+data/paper_state.json
 
 # OS
 .DS_Store

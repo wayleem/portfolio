@@ -1,0 +1,6 @@
+[submodule "strategies/gamma"]
+	path = strategies/gamma
+	url = git@github.com:wayleem/gamma.git
+[submodule "strategies/vix-roll-yield"]
+	path = strategies/vix-roll-yield
+	url = git@github.com:wayleem/vix-roll-yield.git

@@ -1,0 +1,9 @@
+alpaca-py>=0.33
+pandas>=2.1
+numpy>=1.25
+pyarrow
+python-dotenv
+requests
+matplotlib
+seaborn
+httpx>=0.27
