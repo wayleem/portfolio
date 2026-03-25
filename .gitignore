@@ -1,0 +1,12 @@
+# Parquet data files — tracked via Git LFS or excluded entirely
+# Uncomment the line below to exclude all parquet from git
+# (use if repo is for structure/docs only, data lives on disk)
+*.parquet
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
